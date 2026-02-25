@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honocreativity - Elegant Events & Decor | Rwanda</title>
+    <meta name="description" content="Professional event decoration services across Rwanda. Wedding, Birthday, Baby Shower, and Custom Events with creative designs.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/logo.png" alt="Honocreativity Logo" class="logo-img">
+                <span>Honocreativity</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#why-us" class="nav-link">Why Us</a>
+                <a href="#booking" class="nav-link">Book Now</a>
+                <a href="admin-login.html" class="nav-link" style="color: #d4af37; font-weight: 600;">
+                    <i class="fas fa-lock"></i> Admin
+                </a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <img src="images/d4a897932d3d493b466344be97d24d8b.jpg" alt="Event Decoration">
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <!-- Floating Decorative Shapes -->
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">Creating Beautiful Moments Across Rwanda</h1>
+            <p class="hero-subtitle">Wedding • Birthday • Baby Shower • Custom Events</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('booking')">Book Now</button>
+                <a href="tel:0790668251" class="btn btn-secondary">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Honocreativity</h2>
+                    <p>We are a professional event decoration company serving <strong>all over Rwanda</strong>. With expertise in creating stunning, memorable celebrations, we bring your vision to life with creativity and elegance.</p>
+                    <p>From the moment you contact us via WhatsApp, we respond quickly to schedule a consultation. Our team is dedicated to making your special day truly unforgettable with innovative designs and meticulous attention to detail.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Nationwide Coverage</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-comments"></i>
+                            <span>Fast WhatsApp Response</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-sparkles"></i>
+                            <span>Creative Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="images/MiSh_334.jpg" alt="Event Decoration">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services fade-in">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Transform your special moments with our premium decoration services</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Wedding Decoration</h3>
+                    <p>Elegant and sophisticated designs for your perfect wedding day</p>
+                    <button class="btn btn-gold">Learn More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Birthday Decoration</h3>
+                    <p>Colorful and fun setups to celebrate another year of joy</p>
+                    <button class="btn btn-gold">Learn More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Baby Shower</h3>
+                    <p>Soft, sweet designs celebrating the arrival of a new beauty</p>
+                    <button class="btn btn-gold">Learn More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Gift Decoration</h3>
+                    <p>Beautiful wrapping and presentation of your precious gifts</p>
+                    <button class="btn btn-gold">Learn More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Engagement Ceremony</h3>
+                    <p>Romantic settings to mark the beginning of your love story</p>
+                    <button class="btn btn-gold">Learn More</button>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Corporate Events</h3>
+                    <p>Professional and sophisticated ambiance for business celebrations</p>
+                    <button class="btn btn-gold">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery fade-in">
+        <div class="container">
+            <h2 class="section-title">Our Gallery</h2>
+            <p class="section-subtitle">Explore our recent beautiful creations</p>
+            
+            <div class="gallery-grid">
+                <!-- Row 1 -->
+                <div class="gallery-item">
+                    <img src="images/d4a897932d3d493b466344be97d24d8b.jpg" alt="Wedding Decoration 1" loading="lazy">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(0)">View</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/MiSh_334.jpg" alt="Event Setup 2" loading="lazy">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(1)">View</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/exquisite-blue-bliss-birthday-bash-decoration.jpg" alt="Decoration Detail 3" loading="lazy">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(2)">View</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/banquet-hall-noor-function-hall-banquet-hall-3_15_233363-160855799083582.jpg" alt="Birthday Setup 4" loading="lazy">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(3)">View</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/R (1).jpg" alt="Wedding Venue 5" loading="lazy">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(4)">View</button>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="images/whatsapp-image-2022-11-21-at-3-53-57-pm-10_15_451894-168837577045281.jpg" alt="Baby Shower 6" loading="lazy">
+                    <div class="gallery-overlay">
+                        <button class="gallery-btn" onclick="openLightbox(5)">View</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+            <img id="lightboxImage" src="" alt="Gallery Image">
+            <div class="watermark">
+                <img src="images/logo.png" alt="Honocreativity Logo" class="watermark-logo">
+                Honocreativity
+            </div>
+        </div>
+    </div>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us fade-in">
+        <div class="container">
+            <h2 class="section-title">Why Choose Honocreativity</h2>
+            <p class="section-subtitle">Excellence in every detail</p>
+
+            <div class="why-us-grid">
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>Professional</h3>
+                    <p>Expert team with years of experience in event decoration</p>
+                    <div class="counter" data-target="500">0</div>
+                    <small>Events Completed</small>
+                </div>
+
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-map"></i>
+                    </div>
+                    <h3>Available Nationwide</h3>
+                    <p>We serve all over Rwanda with dedicated service</p>
+                    <div class="counter" data-target="30">0</div>
+                    <small>Districts Covered</small>
+                </div>
+
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Fast Response</h3>
+                    <p>Quick WhatsApp response and efficient appointment scheduling</p>
+                    <div class="counter" data-target="24">0</div>
+                    <small>Hour Response Time</small>
+                </div>
+
+                <div class="why-us-card">
+                    <div class="why-us-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Creative Designs</h3>
+                    <p>Unique and innovative ideas tailored to your vision</p>
+                    <div class="counter" data-target="100">0</div>
+                    <small>Design Styles</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking fade-in">
+        <div class="container">
+            <h2 class="section-title">Book Your Event</h2>
+            <p class="section-subtitle">Fill the form below and we'll contact you shortly</p>
+
+            <div class="booking-form-container">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="e.g., 0790668251" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="eventType">Event Type *</label>
+                            <select id="eventType" name="eventType" required>
+                                <option value="">Select an event type</option>
+                                <option value="Wedding Decoration">Wedding Decoration</option>
+                                <option value="Birthday Decoration">Birthday Decoration</option>
+                                <option value="Baby Shower">Baby Shower</option>
+                                <option value="Gift Decoration">Gift Decoration</option>
+                                <option value="Engagement Ceremony">Engagement Ceremony</option>
+                                <option value="Corporate Events">Corporate Events</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="eventDate">Event Date *</label>
+                            <input type="date" id="eventDate" name="eventDate" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="province">Province *</label>
+                            <select id="province" name="province" required onchange="updateDistricts()">
+                                <option value="">Select a province</option>
+                                <option value="Kigali">Kigali</option>
+                                <option value="Eastern">Eastern</option>
+                                <option value="Western">Western</option>
+                                <option value="Northern">Northern</option>
+                                <option value="Southern">Southern</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="district">District *</label>
+                            <select id="district" name="district" required>
+                                <option value="">Select a district</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="budget">Budget (RWF) *</label>
+                            <input type="text" id="budget" name="budget" placeholder="e.g., 500,000 - 2,000,000" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group full-width">
+                            <label for="specialRequest">Special Requests / Additional Notes</label>
+                            <textarea id="specialRequest" name="specialRequest" rows="4" placeholder="Tell us more about your vision, style preferences, etc..."></textarea>
+                        </div>
+                    </div>
+
+                    <div id="bookingError" class="error-message" style="display: none;"></div>
+                    <button type="submit" class="btn btn-primary btn-large" id="submitBtn">Send Booking Request</button>
+                    <p class="form-note">We'll respond within 24 hours via WhatsApp and SMS</p>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display: none;">
+                    <div class="success-content">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Booking Request Sent!</h3>
+                        <p>We've sent your request to WhatsApp and SMS. We'll contact you shortly with more details.</p>
+                        <p>You will be redirected to WhatsApp to send us a message.</p>
+                        <button onclick="resetForm()" class="btn btn-primary">Submit Another Request</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="images/logo.png" alt="Honocreativity Logo" class="footer-logo">
+                    <h3><i class="fas fa-heart"></i> Honocreativity</h3>
+                    <p>Elegant Events & Decor</p>
+                    <p>Creating beautiful moments across Rwanda</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> <a href="tel:0790668251">0790 668 251</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:tuyishimireh8@gmail.com">tuyishimireh8@gmail.com</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Available All Over Rwanda</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Direct Contact</h4>
+                    <a href="https://wa.me/250790668251" class="social-link" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="sms:0790668251" class="social-link">
+                        <i class="fas fa-sms"></i> SMS
+                    </a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Admin</h4>
+                    <a href="admin-login.html" class="social-link">
+                        <i class="fas fa-lock"></i> Admin Login
+                    </a>
+                </div>
+
+                <div class="footer-section">
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Honocreativity. All rights reserved. | Owner: Tuyishimire Honore</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/250790668251" class="floating-whatsapp" title="Chat on WhatsApp" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
